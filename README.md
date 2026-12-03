@@ -2,6 +2,8 @@
 
 声屿是一款原生 Android 播客播放器。可以从中文、英文节目榜单开始，也可以在播客市场按主题刷推荐，或添加自己的 RSS 订阅。
 
+[声屿开发者的爱发电主页](https://ifdian.net/a/soundisle)
+
 **[下载声屿预览 APK（28 MB）](https://github.com/hycjack217-spec/soundisle-android-releases/releases/download/v1.3.0-preview.1/SoundIsle-1.3.0-preview.1.apk)** · [版本说明和校验文件](https://github.com/hycjack217-spec/soundisle-android-releases/releases/tag/v1.3.0-preview.1)
 
 当前版本为 **1.3.0-preview.1**，支持 Android 8.0 及以上。安装后，桌面图标名为「声屿预览」，可与声屿个人版同时安装。
